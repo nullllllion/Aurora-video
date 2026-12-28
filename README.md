@@ -66,5 +66,10 @@ $ npm run build:linux
  - Reload
  <kbd>command + q</kbd>
  - Quit App (while window is open).
- ## LicenseMIT  
+ ## License
+ 
+ MIT; see [LICENSE](./LICENSE)
+
+ ---
+ 
  © [Rahul Bansal](https://github.com/RahulBansal123)
